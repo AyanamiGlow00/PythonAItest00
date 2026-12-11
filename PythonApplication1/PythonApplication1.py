@@ -23,3 +23,4 @@ for color, (x, y) in zip(COLORS, CENTERS):  # zip 把颜色和圆心一一配对
     pen.circle(RADIUS)  # 逆时针画一个半径为 RADIUS 的圆（圆心在当前点左上方）
 
 screen.mainloop()  # 进入事件循环，让窗口一直开着，直到你手动关闭它
+#测试提交
